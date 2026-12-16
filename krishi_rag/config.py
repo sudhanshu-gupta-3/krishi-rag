@@ -46,5 +46,10 @@ RRF_K = 60  # standard reciprocal-rank-fusion constant
 
 # Generation (Groq, OpenAI-compatible API)
 GROQ_BASE_URL = "https://api.groq.com/openai/v1"
-# Llama 3.3 70B was retired from Groq's free tier in Aug 2026; gpt-oss-120b is the suggested successor.
-GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+# Groq's free tier allows 100 requests/day *per model*, so the rewrite and the answer use different
+# models, and each falls back to the next model when its daily quota runs out.
+GROQ_MODEL = os.getenv("GROQ_MODEL", "qwen/qwen3.8-27b")
+ANSWER_MODELS = [GROQ_MODEL] + [m for m in os.getenv(
+    "GROQ_FALLBACK_MODELS", "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",") if m and m != GROQ_MODEL]
+REWRITE_MODELS = [m for m in os.getenv(
+    "GROQ_REWRITE_MODELS", "openai/gpt-oss-20b,qwen/qwen3.8-27b").split(",") if m]

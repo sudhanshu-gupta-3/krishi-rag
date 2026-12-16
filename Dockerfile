@@ -1,4 +1,4 @@
-# Hugging Face Spaces (Docker SDK). Serves the Streamlit app on port 7860.
+# Portable container image (any Docker host). Serves the Streamlit app on port 7860.
 FROM python:3.10-slim
 
 ENV PYTHONUNBUFFERED=1 \
@@ -7,13 +7,12 @@ ENV PYTHONUNBUFFERED=1 \
     HF_HOME=/home/user/.cache/huggingface \
     STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
 
-# Spaces run containers as uid 1000
+# non-root user
 RUN useradd -m -u 1000 user
 WORKDIR /home/user/app
 
 COPY requirements.txt .
-RUN pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu \
- && pip install -r requirements.txt
+RUN pip install -r requirements.txt
 
 USER user
 COPY --chown=user krishi_rag ./krishi_rag

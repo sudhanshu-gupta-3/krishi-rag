@@ -1,4 +1,6 @@
-# Runtime (the deployed app). torch is installed separately as a CPU wheel in the Dockerfile.
+# Runtime (the deployed app). CPU-only torch keeps the install ~10x smaller than the CUDA build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
 sentence-transformers==4.1.0
 transformers==4.51.3
 faiss-cpu==1.11.0

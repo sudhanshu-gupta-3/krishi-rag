@@ -10,3 +10,4 @@ __pycache__/
 data/raw/
 # experimental indexes (only the default index is shipped)
 data/index-*/
+eval/results/last_run.log

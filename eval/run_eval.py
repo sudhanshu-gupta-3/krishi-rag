@@ -50,12 +50,15 @@ def page_key(chunk: dict) -> str:
 
 def retrieval_metrics(retriever: Retriever, qs: list[dict], mode: str, k: int = 10,
                       rewrites: dict | None = None) -> dict:
-    """mode is a Retriever mode, or 'hybrid+rewrite' (fuse in the LLM's English rewrite)."""
+    """mode is a Retriever mode, 'hybrid+rewrite' (hybrid search on the LLM's English rewrite,
+    as the app does) or 'hybrid+fused-rewrite' (original and rewrite rankings fused)."""
     rows = []
     t0 = time.perf_counter()
     for q in qs:
+        rw = (rewrites or {}).get(q["id"])
         if mode == "hybrid+rewrite":
-            rw = rewrites.get(q["id"])
+            hits = retriever.search(rw or q["q"], k=k, mode="hybrid")
+        elif mode == "hybrid+fused-rewrite":
             hits = retriever.search(q["q"], k=k, mode="hybrid", extra_queries=[rw] if rw else None)
         else:
             hits = retriever.search(q["q"], k=k, mode=mode)
@@ -81,37 +84,50 @@ def retrieval_metrics(retriever: Retriever, qs: list[dict], mode: str, k: int = 
             "latency_ms": latency_ms, "rows": rows}
 
 
-def get_rewrites(qs: list[dict], model: str) -> dict:
+def get_rewrites(qs: list[dict]) -> dict:
     """English rewrites for non-English questions (cached so reruns don't spend API calls)."""
     from krishi_rag.generate import get_client, rewrite_query
 
-    cache_file = RESULTS_DIR / f"rewrites_{model.replace('/', '_')}.json"
+    cache_file = RESULTS_DIR / "rewrites.json"
     cache = json.loads(cache_file.read_text(encoding="utf-8")) if cache_file.exists() else {}
     client = get_client()
     for q in qs:
         if q["q"] not in cache:
-            cache[q["q"]] = rewrite_query(q["q"], client, model)
-            time.sleep(1)
-    cache_file.write_text(json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8")
+            cache[q["q"]] = rewrite_query(q["q"], client)
+            cache_file.write_text(json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8")
     return {q["id"]: cache[q["q"]] for q in qs}
 
 
-def generation_metrics(retriever: Retriever, qs: list[dict], k: int, model: str,
-                       rewrites: dict) -> dict:
-    from krishi_rag.generate import generate, get_client, is_refusal, query_style
+def generation_metrics(retriever: Retriever, qs: list[dict], k: int, models: list[str],
+                       rewrites: dict, fresh: bool = False) -> dict:
+    """Answers are cached in generation_rows.json keyed by question + retrieved chunks, so reruns
+    only pay for questions whose context changed, and a run stopped by the free-tier daily quota
+    can be resumed later."""
+    from krishi_rag.generate import QuotaExhausted, generate, get_client, is_refusal, query_style
     from krishi_rag.text import detect_lang
 
     client = get_client()
+    cache_file = RESULTS_DIR / "generation_rows.json"
+    cache = {} if fresh or not cache_file.exists() else json.loads(cache_file.read_text("utf-8"))
     rows = []
     for q in qs:
         rw = rewrites.get(q["id"])
-        hits = retriever.search(q["q"], k=k, mode="hybrid", extra_queries=[rw] if rw else None)
+        hits = retriever.search(rw or q["q"], k=k, mode="hybrid")
+        hit_ids = [h.chunk["id"] for h in hits]
+        if q["id"] in cache and cache[q["id"]].get("hit_ids") == hit_ids:
+            rows.append(cache[q["id"]])
+            continue
         t0 = time.perf_counter()
-        ans = generate(q["q"], hits, client=client, model=model)
+        try:
+            ans = generate(q["q"], hits, client=client, models=models)
+        except QuotaExhausted as e:
+            print(f"  stopping early: {e}; rerun later to resume")
+            break
         dt = time.perf_counter() - t0
         text = ans.text
-        row = {"id": q["id"], "type": q["type"], "answer": text, "cited": ans.cited,
-               "latency_s": round(dt, 2), "refused": is_refusal(text)}
+        row = {"id": q["id"], "type": q["type"], "model": ans.model, "answer": text,
+               "cited": ans.cited, "latency_s": round(dt, 2), "refused": is_refusal(text),
+               "rewrite": rw, "hit_ids": hit_ids}
         if q["type"] == "unanswerable":
             row["correct"] = row["refused"]
         else:
@@ -124,8 +140,11 @@ def generation_metrics(retriever: Retriever, qs: list[dict], k: int, model: str,
         want = query_style(q["q"])
         row["lang_ok"] = (detect_lang(text) == "hi") if want == "Hindi" else (detect_lang(text) == "en")
         rows.append(row)
-        print(f"  {q['id']:<5} {'OK ' if row['correct'] else 'BAD'} cites={ans.cited} {dt:.1f}s")
-        time.sleep(2)  # stay inside free-tier rate limits
+        cache[q["id"]] = row
+        cache_file.write_text(json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(f"  {q['id']:<5} {'OK ' if row['correct'] else 'BAD'} cites={ans.cited} "
+              f"{ans.model} {dt:.1f}s", flush=True)
+        time.sleep(1)
 
     ans_rows = [r for r in rows if r["type"] != "unanswerable"]
     un_rows = [r for r in rows if r["type"] == "unanswerable"]
@@ -133,7 +152,8 @@ def generation_metrics(retriever: Retriever, qs: list[dict], k: int, model: str,
     for r in ans_rows:
         by_type[r["type"]].append(r["correct"])
     return {
-        "model": model,
+        "models_used": sorted({r["model"] for r in rows}),
+        "n_answered": len(rows),
         "answer_accuracy": sum(r["correct"] for r in ans_rows) / len(ans_rows),
         "accuracy_by_type": {t: sum(v) / len(v) for t, v in by_type.items()},
         "accuracy_when_context_has_gold": (
@@ -157,7 +177,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--generate", action="store_true")
     ap.add_argument("--k", type=int, default=6, help="chunks passed to the LLM")
-    ap.add_argument("--model", default=None)
+    ap.add_argument("--model", default=None, help="answer with only this model (default: app's chain)")
+    ap.add_argument("--fresh", action="store_true", help="ignore cached generation rows")
     ap.add_argument("--index", default=None, help="index dir (default: data/index)")
     ap.add_argument("--no-llm", action="store_true", help="skip the LLM query-rewrite mode")
     args = ap.parse_args()
@@ -169,12 +190,12 @@ def main():
     retriever = Retriever(Path(args.index)) if args.index else Retriever()
     RESULTS_DIR.mkdir(exist_ok=True)
 
-    from krishi_rag.config import GROQ_MODEL
+    from krishi_rag.config import ANSWER_MODELS
     from krishi_rag.generate import get_client
-    model = args.model or GROQ_MODEL
+    models = [args.model] if args.model else ANSWER_MODELS
     llm = get_client() is not None and not args.no_llm
-    rewrites = get_rewrites(qs, model) if llm else {}
-    modes = [*MODES, "hybrid+rewrite"] if llm else list(MODES)
+    rewrites = get_rewrites(qs) if llm else {}
+    modes = [*MODES, "hybrid+fused-rewrite", "hybrid+rewrite"] if llm else list(MODES)
     results = {"embed_model": retriever.meta["embed_model"], "n_chunks": len(retriever.chunks),
                "retrieval": [retrieval_metrics(retriever, answerable, m, rewrites=rewrites)
                              for m in modes]}
@@ -192,9 +213,11 @@ def main():
     if args.generate:
         if not llm:
             raise SystemExit("GROQ_API_KEY not set; cannot run generation eval")
-        g = generation_metrics(retriever, qs, args.k, model, rewrites)
+        g = generation_metrics(retriever, qs, args.k, models, rewrites, args.fresh)
         results["generation"] = g
-        lines += [f"\n### Generation (`{g['model']}`, hybrid+rewrite retrieval, top-{args.k} chunks)\n",
+        lines += [f"\n### Generation ({g['n_answered']}/{len(qs)} questions; models: "
+                  f"{', '.join(f'`{m}`' for m in g['models_used'])}; hybrid+rewrite retrieval, "
+                  f"top-{args.k} chunks)\n",
                   "| Metric | Value |", "|---|---|",
                   f"| Answer accuracy (all key facts present) | {fmt(g['answer_accuracy'])}% |",
                   f"| ...when retrieved context contains the answer | "

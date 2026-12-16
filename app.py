@@ -10,8 +10,17 @@ os.environ.setdefault("USE_TF", "0")  # keep sentence-transformers from importin
 
 import streamlit as st
 
-from krishi_rag.config import GROQ_MODEL
-from krishi_rag.rag import Pipeline
+# On Streamlit Community Cloud the key lives in the app's Secrets; expose it the same way
+# a local .env does, before krishi_rag reads its config.
+try:
+    for _key in ("GROQ_API_KEY", "GROQ_MODEL"):
+        if _key in st.secrets and not os.getenv(_key):
+            os.environ[_key] = str(st.secrets[_key])
+except Exception:  # noqa: BLE001 - no secrets.toml locally: .env / environment is used instead
+    pass
+
+from krishi_rag.config import ANSWER_MODELS  # noqa: E402
+from krishi_rag.rag import Pipeline  # noqa: E402
 
 st.set_page_config(page_title="Krishi Sahayak · Farmer Scheme Q&A", page_icon="🌾", layout="wide")
 
@@ -32,6 +41,27 @@ def load_pipeline() -> Pipeline:
 
 pipe = load_pipeline()
 
+
+class _DontCache(Exception):
+    def __init__(self, result):
+        self.result = result
+
+
+@st.cache_data(ttl=24 * 3600, max_entries=2000, show_spinner=False)
+def _cached_ask(question: str, k: int, use_rewrite: bool):
+    res = pipe.ask(question, k=k, use_rewrite=use_rewrite)
+    if res.error or (pipe.llm_enabled and res.answer is None):
+        raise _DontCache(res)  # never cache failures (e.g. quota hit): retry next time
+    return res
+
+
+def ask(question: str, k: int, use_rewrite: bool):
+    """Repeat questions (e.g. the example buttons) are served from cache, saving LLM quota."""
+    try:
+        return _cached_ask(question, k, use_rewrite)
+    except _DontCache as e:
+        return e.result
+
 with st.sidebar:
     st.header("🌾 Krishi Sahayak")
     st.write(
@@ -44,12 +74,12 @@ with st.sidebar:
     )
     k = st.slider("Sources to retrieve", 3, 10, 6)
     use_rewrite = st.toggle("Cross-lingual query rewrite", value=True,
-                            help="Rewrite Hindi/Hinglish questions into English as an extra "
-                                 "search query, so they also match English-only documents.")
+                            help="Search with an English rewrite of Hindi/Hinglish questions, so "
+                                 "they also find guidelines that exist only in English.")
     st.divider()
     st.caption(f"Retrieval: BM25 + `{pipe.retriever.meta['embed_model']}` (RRF fusion) over "
                f"{len(pipe.retriever.chunks)} chunks")
-    st.caption(f"LLM: `{GROQ_MODEL}` via Groq" if pipe.llm_enabled
+    st.caption(f"LLM: `{ANSWER_MODELS[0]}` via Groq (falls back to other models)" if pipe.llm_enabled
                else "LLM: not configured, so only retrieved sources are shown")
     st.caption("Not official advice. Always confirm with your district agriculture office.")
 
@@ -67,9 +97,12 @@ question = st.text_input("Your question / आपका प्रश्न", key=
 
 if question.strip():
     with st.spinner("Searching guidelines and drafting an answer…"):
-        res = pipe.ask(question.strip(), k=k, use_rewrite=use_rewrite)
+        res = ask(question.strip(), k, use_rewrite)
 
-    if res.error:
+    if res.error and "rate-limited" in res.error:
+        st.info("Today's free AI quota is used up, so no answer can be written right now. "
+                "The most relevant official passages are below. Please try again tomorrow.")
+    elif res.error:
         st.warning(res.error)
     if res.answer:
         st.subheader("Answer")
@@ -82,6 +115,8 @@ if question.strip():
         meta.append(f"English search query: *{res.rewrite}*")
     meta.append(" · ".join(f"{name.replace('_s', '')} {secs:.2f}s"
                            for name, secs in res.timings.items()))
+    if res.answer:
+        meta.append(f"model: {res.answer.model}")
     st.caption("  \n".join(meta))
 
     st.subheader("Sources")

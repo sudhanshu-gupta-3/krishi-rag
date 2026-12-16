@@ -75,6 +75,7 @@ def test_rrf_fuse_rewards_agreement():
     ("See [2] and [2] again", 5, [2]),
     ("Out of range [9]", 5, []),
     ("No citations", 5, []),
+    ("Grouped [1, 3] and fullwidth 【2】", 5, [1, 2, 3]),
 ])
 def test_parse_citations(text, n, expected):
     assert parse_citations(text, n) == expected
@@ -83,6 +84,7 @@ def test_parse_citations(text, n, expected):
 def test_query_style():
     assert query_style("पीएम किसान क्या है") == "Hindi"
     assert query_style("pm kisan me kitna paisa milta hai") == "Hinglish"
+    assert query_style("What is the monthly pension under the PM Kisan Maan-Dhan Yojana?") == "English"
     assert query_style("What is PM-KISAN?") == "English"
 
 

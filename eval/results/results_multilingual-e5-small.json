@@ -41,7 +41,7 @@
           "mrr@10": 0.6222222222222222
         }
       },
-      "latency_ms": 0.9455884050955807,
+      "latency_ms": 1.729763767587534,
       "rows": [
         {
           "id": "en01",
@@ -429,7 +429,7 @@
           "mrr@10": 0.4
         }
       },
-      "latency_ms": 30.455527536948953,
+      "latency_ms": 32.393081159249924,
       "rows": [
         {
           "id": "en01",
@@ -817,7 +817,7 @@
           "mrr@10": 0.6
         }
       },
-      "latency_ms": 33.897807246303536,
+      "latency_ms": 24.853186956876755,
       "rows": [
         {
           "id": "en01",
@@ -1165,6 +1165,2689 @@
           "rank": 2
         }
       ]
+    },
+    {
+      "mode": "hybrid+fused-rewrite",
+      "all": {
+        "n": 69,
+        "hit@1": 0.782608695652174,
+        "hit@3": 0.9420289855072463,
+        "hit@5": 0.9710144927536232,
+        "mrr@10": 0.863204508856683
+      },
+      "by_type": {
+        "en": {
+          "n": 49,
+          "hit@1": 0.8979591836734694,
+          "hit@3": 0.9795918367346939,
+          "hit@5": 0.9795918367346939,
+          "mrr@10": 0.9387755102040817
+        },
+        "hi": {
+          "n": 9,
+          "hit@1": 0.6666666666666666,
+          "hit@3": 0.8888888888888888,
+          "hit@5": 1.0,
+          "mrr@10": 0.8
+        },
+        "cross": {
+          "n": 6,
+          "hit@1": 0.3333333333333333,
+          "hit@3": 0.6666666666666666,
+          "hit@5": 0.8333333333333334,
+          "mrr@10": 0.5324074074074074
+        },
+        "hinglish": {
+          "n": 5,
+          "hit@1": 0.4,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.6333333333333333
+        }
+      },
+      "latency_ms": 33.536524637568526,
+      "rows": [
+        {
+          "id": "en01",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en02",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en03",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en04",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en09",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en10",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en11",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en12",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en13",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en17",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en18",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en19",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en20",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en21",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en22",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en23",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en24",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en25",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en26",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en27",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en28",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en29",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en30",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en31",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en32",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en33",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en34",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en35",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en36",
+          "type": "en",
+          "rank": 3
+        },
+        {
+          "id": "en37",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en38",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en39",
+          "type": "en",
+          "rank": 6
+        },
+        {
+          "id": "en40",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en41",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en42",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en43",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en44",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en45",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en46",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en47",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en48",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en49",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "hi01",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi02",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi03",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi04",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi05",
+          "type": "hi",
+          "rank": 5
+        },
+        {
+          "id": "hi06",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi07",
+          "type": "cross",
+          "rank": 2
+        },
+        {
+          "id": "hi08",
+          "type": "cross",
+          "rank": 1
+        },
+        {
+          "id": "hi09",
+          "type": "cross",
+          "rank": 1
+        },
+        {
+          "id": "hi10",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi11",
+          "type": "cross",
+          "rank": 4
+        },
+        {
+          "id": "hi12",
+          "type": "cross",
+          "rank": 9
+        },
+        {
+          "id": "hi13",
+          "type": "hi",
+          "rank": 2
+        },
+        {
+          "id": "hi14",
+          "type": "cross",
+          "rank": 3
+        },
+        {
+          "id": "hi15",
+          "type": "hi",
+          "rank": 2
+        },
+        {
+          "id": "hg01",
+          "type": "hinglish",
+          "rank": 3
+        },
+        {
+          "id": "hg02",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg03",
+          "type": "hinglish",
+          "rank": 2
+        },
+        {
+          "id": "hg04",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg05",
+          "type": "hinglish",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "mode": "hybrid+rewrite",
+      "all": {
+        "n": 69,
+        "hit@1": 0.8260869565217391,
+        "hit@3": 0.927536231884058,
+        "hit@5": 0.9710144927536232,
+        "mrr@10": 0.8869565217391304
+      },
+      "by_type": {
+        "en": {
+          "n": 49,
+          "hit@1": 0.8979591836734694,
+          "hit@3": 0.9795918367346939,
+          "hit@5": 0.9795918367346939,
+          "mrr@10": 0.9387755102040817
+        },
+        "hi": {
+          "n": 9,
+          "hit@1": 0.7777777777777778,
+          "hit@3": 0.8888888888888888,
+          "hit@5": 1.0,
+          "mrr@10": 0.8611111111111112
+        },
+        "cross": {
+          "n": 6,
+          "hit@1": 0.5,
+          "hit@3": 0.8333333333333334,
+          "hit@5": 0.8333333333333334,
+          "mrr@10": 0.6666666666666666
+        },
+        "hinglish": {
+          "n": 5,
+          "hit@1": 0.6,
+          "hit@3": 0.6,
+          "hit@5": 1.0,
+          "mrr@10": 0.6900000000000001
+        }
+      },
+      "latency_ms": 31.259449275608677,
+      "rows": [
+        {
+          "id": "en01",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en02",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en03",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en04",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en09",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en10",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en11",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en12",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en13",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en17",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en18",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en19",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en20",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en21",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en22",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en23",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en24",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en25",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en26",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en27",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en28",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en29",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en30",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en31",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en32",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en33",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en34",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en35",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en36",
+          "type": "en",
+          "rank": 3
+        },
+        {
+          "id": "en37",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en38",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en39",
+          "type": "en",
+          "rank": 6
+        },
+        {
+          "id": "en40",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en41",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en42",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en43",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en44",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en45",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en46",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en47",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en48",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en49",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "hi01",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi02",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi03",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi04",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi05",
+          "type": "hi",
+          "rank": 2
+        },
+        {
+          "id": "hi06",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi07",
+          "type": "cross",
+          "rank": 1
+        },
+        {
+          "id": "hi08",
+          "type": "cross",
+          "rank": 2
+        },
+        {
+          "id": "hi09",
+          "type": "cross",
+          "rank": 1
+        },
+        {
+          "id": "hi10",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi11",
+          "type": "cross",
+          "rank": 6
+        },
+        {
+          "id": "hi12",
+          "type": "cross",
+          "rank": 1
+        },
+        {
+          "id": "hi13",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi14",
+          "type": "cross",
+          "rank": 3
+        },
+        {
+          "id": "hi15",
+          "type": "hi",
+          "rank": 4
+        },
+        {
+          "id": "hg01",
+          "type": "hinglish",
+          "rank": 5
+        },
+        {
+          "id": "hg02",
+          "type": "hinglish",
+          "rank": 4
+        },
+        {
+          "id": "hg03",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg04",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg05",
+          "type": "hinglish",
+          "rank": 1
+        }
+      ]
     }
-  ]
+  ],
+  "generation": {
+    "models_used": [
+      "qwen/qwen3.8-27b"
+    ],
+    "n_answered": 73,
+    "answer_accuracy": 0.9710144927536232,
+    "accuracy_by_type": {
+      "en": 1.0,
+      "hi": 1.0,
+      "cross": 0.6666666666666666,
+      "hinglish": 1.0
+    },
+    "accuracy_when_context_has_gold": 0.9710144927536232,
+    "citation_rate": 1.0,
+    "citation_precision": 0.9118357487922706,
+    "refusal_on_unanswerable": 1.0,
+    "false_refusal_on_answerable": 0.028985507246376812,
+    "language_match": 1.0,
+    "median_latency_s": 11.65,
+    "rows": [
+      {
+        "id": "en01",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "A farmer family is provided a benefit of Rs.6000 per annum [1]. This amount is payable in three equal installments, every four months [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 0.5,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-og-orig-en:p1:1",
+          "pmkisan-faq-en:p6:0",
+          "pmkisan-faq-en:p4:0",
+          "pmkisan-faq-en:p3:0",
+          "pmkisan-faq-en:p1:1",
+          "pmkisan-og-en:p2:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en02",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The PM-KISAN benefit is paid in three equal installments every four months [1][2]. Each installment is worth Rs.2000/- [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 0.29,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-faq-en:p2:1",
+          "pmkisan-faq-en:p1:2",
+          "pmkisan-faq-en:p8:3",
+          "pmkisan-og-orig-en:p4:3",
+          "pmkisan-faq-en:p8:2",
+          "pmkisan-og-orig-en:p10:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en03",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "A landholder farmer's family is defined as a family comprising of the husband, wife, and minor children who own cultivable land as per the land records of the concerned State or Union Territory [1][2][3]. The existing land-ownership system is used to identify beneficiaries for calculating the benefit [1][2][3].",
+        "cited": [
+          1,
+          2,
+          3
+        ],
+        "latency_s": 0.4,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-og-en:p2:1",
+          "pmkisan-faq-en:p4:0",
+          "pmkisan-og-orig-en:p1:1",
+          "pmkisan-faq-en:p6:0",
+          "pmkisan-og-orig-en:p2:2",
+          "pmkisan-og-en:p2:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en04",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Retired pensioners are generally **not eligible** for PM-KISAN benefits if their monthly pension is Rs.10,000/- or more [1][2][3][5]. However, retired Multi Tasking Staff, Class IV, or Group D employees are **eligible** for the scheme, even if they are pensioners [1][2][3][4][5].",
+        "cited": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "latency_s": 0.42,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-og-orig-en:p2:1",
+          "pmkisan-og-en:p3:0",
+          "pmkisan-og-orig-en:p2:0",
+          "pmkisan-faq-en:p2:2",
+          "pmkisan-faq-en:p2:0",
+          "pmkmy-og-en:p4:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en05",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "No, a person who paid Income Tax in the last assessment year is excluded from the benefits of the PM-KISAN scheme [1][2]. This category is explicitly listed as ineligible for the financial assistance [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 3.42,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-og-en:p3:0",
+          "pmkisan-og-orig-en:p2:1",
+          "pmkmy-og-en:p3:2",
+          "pmkmy-faq-en:p2:0",
+          "pmkisan-faq-en:p2:1",
+          "pmkmy-faq-en:p2:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en06",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The cut-off date for determining eligibility of beneficiaries under the PM-KISAN scheme is 01.02.2019 [1][2][3]. No changes in land ownership after this date will be considered for eligibility for the next 5 years, except for transfers due to succession in case of the landholder's death [1][2].",
+        "cited": [
+          1,
+          2,
+          3
+        ],
+        "latency_s": 12.62,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-faq-en:p3:1",
+          "pmkisan-og-en:p3:2",
+          "pmkisan-og-orig-en:p3:0",
+          "pmkisan-faq-en:p3:0",
+          "pmkisan-og-en:p4:2",
+          "pmkisan-og-orig-en:p3:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en07",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "No, a tenant farmer who does not own the land is not eligible for PM-KISAN benefits [1]. The scheme requires that the cultivable land must be in the farmer's own name as per the land records of the concerned State or UT [1]. If the land is owned by a father or forefather but not transferred to the tenant's name, they are not eligible [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 12.64,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-faq-en:p4:0",
+          "pmkmy-faq-en:p3:1",
+          "pmkisan-faq-en:p2:2",
+          "pmkisan-faq-en:p3:0",
+          "pmkisan-og-orig-en:p2:2",
+          "pmkisan-faq-en:p1:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en08",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "If a beneficiary provides an incorrect self-declaration under PM-KISAN, they are liable for the recovery of the financial benefit that was transferred to them [1][2][3]. Additionally, the beneficiary may face other penal actions as per the law [1][2][3].",
+        "cited": [
+          1,
+          2,
+          3
+        ],
+        "latency_s": 10.77,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-og-orig-en:p2:2",
+          "pmkisan-faq-en:p3:0",
+          "pmkisan-og-en:p3:1",
+          "pmkisan-og-en:p4:3",
+          "pmkisan-og-orig-en:p3:3",
+          "pmkisan-og-en:p6:3"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en09",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Yes, farmers with land in urban areas are covered under the PM-KISAN scheme, provided that the land is under actual cultivation [1][2]. The scheme does not make a distinction between urban and rural cultivable land [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 13.91,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-faq-add-en:p1:0",
+          "pmkisan-faq-en:p7:0",
+          "pmkisan-og-en:p5:1",
+          "pmkisan-faq-en:p4:1",
+          "pmkisan-grievance-en:p1:0",
+          "pmkisan-refund-en:p1:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en10",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "A farmer can check the payment status of their PM-KISAN installments by using the \"Beneficiary Status\" link on the portal [1]. To do this, they must quote their Aadhaar Number, Bank Account Number, or registered Mobile Number [2]. This allows the beneficiary to ascertain the status of their installment payments themselves [2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 10.63,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-faq-en:p5:2",
+          "pmkisan-faq-en:p5:3",
+          "pmkisan-faq-en:p8:1",
+          "pmkisan-og-en:p9:1",
+          "pmkisan-og-orig-en:p6:1",
+          "pmkisan-og-orig-en:p5:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en11",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "An eligible farmer whose name is missing from the beneficiary list can approach the District Level Grievance Redressal Monitoring Committee in their district for inclusion [1]. Additionally, farmers can submit their details online through the \"New Farmer's Registration\" link on the PM-KISAN web-portal (www.pmkisan.gov.in) [1]. This online form is then forwarded to the State Nodal Officer for verification before the data is processed for payment [5].",
+        "cited": [
+          1,
+          5
+        ],
+        "latency_s": 11.69,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-faq-en:p5:1",
+          "pmkisan-og-en:p6:1",
+          "pmkisan-og-orig-en:p3:2",
+          "pmkisan-faq-en:p3:0",
+          "pmkisan-faq-en:p5:2",
+          "pmkisan-faq-en:p4:2"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en12",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Grievances or complaints under the PM-KISAN scheme should be disposed of on merit preferably within two weeks [1][2][3][6].",
+        "cited": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "latency_s": 11.57,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-grievance-en:p1:2",
+          "pmkisan-og-orig-en:p4:1",
+          "pmkisan-og-en:p7:0",
+          "pmkisan-grievance-en:p2:0",
+          "pmkisan-og-orig-en:p9:1",
+          "pmkisan-og-en:p7:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en13",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "In the case of a joint holding, the PM-KISAN benefit is transferred to the bank account of the family member with the highest quantum of land holding [1][2]. If two or more family members have the same amount of cultivable land, the benefit goes to the eldest member among them [2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 11.59,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.5,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-clar-en:p1:0",
+          "pmkisan-og-orig-en:p2:3",
+          "pmkisan-og-orig-en:p2:2",
+          "pmkisan-faq-en:p4:0",
+          "pmkisan-og-en:p4:2",
+          "pmkisan-og-en:p2:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en14",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "A non-eligible person can return the money by asking their destination bank to reverse the transaction entry [2]. The bank will deposit the returned amount into a separate account of the accredited bank and send it to the PAO with the beneficiary's UTR and IIN details [2]. Alternatively, the beneficiary can return the money through the State Government via the NRTP portal (Bharatkosh.gov.in) [1]. In both cases, the State Government must delete the beneficiary from the database to stop further payments [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 11.64,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-refund-en:p2:0",
+          "pmkisan-refund-en:p1:2",
+          "pmkisan-refund-en:p1:1",
+          "pmkisan-og-orig-en:p2:3",
+          "pmkmy-og-en:p4:1",
+          "pmkisan-og-en:p12:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en15",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "No, there is no last date for registration or accepting applications from eligible farmers under the PM-KISAN scheme [1]. It has been explicitly clarified to registering agencies that they must continue to accept applications without any deadline [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.53,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-grievance-en:p2:1",
+          "pmkisan-grievance-en:p1:2",
+          "pmkisan-og-en:p9:0",
+          "pmkisan-faq-en:p1:1",
+          "pmkisan-og-en:p9:1",
+          "pmkisan-og-orig-en:p6:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en16",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The states exempted from the Aadhaar requirement under PM-KISAN are Assam, Meghalaya, and Jammu & Kashmir (now the Union Territories of J&K and Ladakh) [1][2]. This exemption was granted because Aadhaar numbers had not been issued to most citizens in these regions [2]. The exemption was valid until 31st March 2020, by which time these states were required to complete Aadhaar enrollment and seeding [3][4].",
+        "cited": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "latency_s": 12.71,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.75,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-og-en:p6:2",
+          "pmkisan-faq-en:p4:2",
+          "pmkisan-faq-en:p9:0",
+          "pmkisan-faq-en:p6:2",
+          "pmkisan-aadhaar-en:p1:1",
+          "pmkisan-aadhaar-en:p1:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en17",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Yes, a farmer is eligible for PM-KISAN if the land was inherited after the death of the landowner [2]. Benefits are allowed in cases where the transfer of ownership of cultivable land takes place on account of succession due to the death of the landowner, even if it occurs after the cut-off date of 01.02.2019 [5]. In such cases, the new beneficiary's details must be updated in the PM-KISAN portal along with fresh self-declarations [4].",
+        "cited": [
+          2,
+          4,
+          5
+        ],
+        "latency_s": 13.71,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-faq-en:p1:1",
+          "pmkisan-og-orig-en:p3:0",
+          "pmkmy-sf-en:p2:0",
+          "pmkisan-og-en:p4:2",
+          "pmkisan-faq-en:p3:1",
+          "pmkisan-faq-en:p4:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en18",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "No, agricultural land being used for non-agricultural purposes is not covered for benefit under the PM-KISAN scheme [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 10.75,
+        "refused": true,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-faq-add-en:p1:0",
+          "pmkisan-faq-en:p7:1",
+          "pmkisan-og-orig-en:p1:2",
+          "pmkisan-faq-en:p4:1",
+          "pmkisan-refund-en:p1:1",
+          "pmkisan-og-en:p6:4"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en19",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "States and UTs should ensure checking for around 5% of the beneficiaries for eligibility during the year [1][2][4].",
+        "cited": [
+          1,
+          2,
+          4
+        ],
+        "latency_s": 10.62,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkisan-og-en:p12:2",
+          "pmkisan-og-orig-en:p9:1",
+          "pmkisan-og-orig-en:p3:1",
+          "pmkisan-og-en:p12:1",
+          "pmkisan-og-orig-en:p3:3",
+          "pmkisan-og-orig-en:p4:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en20",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Banks have been instructed to issue the Kisan Credit Card (KCC) within 4 days of receiving the completed application from farmers [1]. Additionally, the Department of Financial Services directed all banks to ensure the KCC is issued within two weeks of the submission of the application [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 12.58,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "kcc-en:p1:1",
+          "kcc-en:p4:0",
+          "kcc-form-en:p1:3",
+          "kcc-form-en:p1:0",
+          "kcc-form-en:p1:2",
+          "kcc-en:p9:3"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en21",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Processing, documentation, inspection, ledger folio, and other service charges for Kisan Credit Card (KCC) loans are waived up to Rs. 3 lakhs [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 11.58,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "kcc-en:p1:0",
+          "kcc-en:p1:1",
+          "kcc-form-en:p1:3",
+          "kcc-en:p9:3",
+          "kcc-form-en:p1:2",
+          "kcc-en:p4:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en22",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "To get a Kisan Credit Card, a PM-KISAN beneficiary must submit a copy of their land record and details of the crops sown [3][4]. They are also required to fill out a one-page simplified form that includes their land record details, crop details, and a declaration that they have not availed the benefit of KCC from any other branch [2].",
+        "cited": [
+          2,
+          3,
+          4
+        ],
+        "latency_s": 11.66,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "kcc-en:p2:2",
+          "kcc-en:p3:1",
+          "kcc-en:p2:1",
+          "kcc-en:p2:0",
+          "pmkisan-faq-en:p5:2",
+          "kcc-en:p4:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en23",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The premium for PMJJBY that is auto-debited from the PM-KISAN account is Rs.330/- per annum [1][2][4].",
+        "cited": [
+          1,
+          2,
+          4
+        ],
+        "latency_s": 13.56,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "kcc-form-en:p1:0",
+          "kcc-en:p9:0",
+          "pmkmy-faq-en:p4:2",
+          "kcc-form-en:p1:1",
+          "pmkmy-og-en:p6:3",
+          "kcc-en:p4:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en24",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Yes, farmers who already have a Kisan Credit Card (KCC) can approach their bank branch to include an admissible enhanced limit for livestock and fisheries [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 12.7,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "kcc-en:p3:0",
+          "kcc-en:p4:0",
+          "kcc-en:p5:1",
+          "kcc-en:p5:0",
+          "kcc-en:p4:1",
+          "kcc-en:p2:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en25",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Under the PM Kisan Maan-Dhan Yojana, eligible small and marginal farmers receive a fixed monthly pension of Rs. 3000/- upon attaining the age of 60 years [1][2][3].",
+        "cited": [
+          1,
+          2,
+          3
+        ],
+        "latency_s": 13.83,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-faq-en:p1:0",
+          "pmkmy-og-en:p1:1",
+          "pmkmy-sf-en:p1:0",
+          "pmkmy-faq-en:p5:0",
+          "pmkmy-og-en:p6:3",
+          "pmkmy-faq-en:p4:2"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en26",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The entry age group for the Pradhan Mantri Kisan Maan-Dhan Yojana (PM-KMY) is 18 to 40 years [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 13.53,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-og-en:p1:0",
+          "pmkmy-faq-en:p1:0",
+          "pmkmy-faq-en:p8:1",
+          "pmkmy-faq-en:p2:1",
+          "pmkmy-faq-en:p1:1",
+          "pmkmy-og-en:p1:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en27",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The monthly contribution for a farmer under PM-KMY ranges between Rs. 55 and Rs. 200 [1]. This amount depends on the age at which the farmer enters the scheme [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 15.71,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-og-en:p5:0",
+          "pmkmy-faq-en:p1:0",
+          "pmkmy-og-en:p1:1",
+          "pmkmy-og-en:p6:3",
+          "pmkmy-sf-en:p2:0",
+          "pmkmy-og-en:p4:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en28",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "If a PM-KMY pensioner dies after the vesting date, the spouse is entitled to receive 50% of the pension as a Family Pension [1][2]. This amount is specifically Rs. 1500 per month [5]. The spouse must not already be a beneficiary of the scheme, and this benefit is applicable only to the spouse [1][2].",
+        "cited": [
+          1,
+          2,
+          5
+        ],
+        "latency_s": 11.65,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-faq-en:p5:3",
+          "pmkmy-faq-en:p1:1",
+          "pmkmy-og-en:p6:0",
+          "pmkmy-faq-en:p5:2",
+          "pmkmy-sf-en:p2:0",
+          "pmkmy-og-en:p5:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en29",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The Life Insurance Corporation of India (LIC) acts as the Pension Fund Manager for the PM-KMY scheme [1]. LIC is also responsible for the pension pay-out [1][3][5].",
+        "cited": [
+          1,
+          3,
+          5
+        ],
+        "latency_s": 12.57,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-faq-en:p4:1",
+          "pmkmy-faq-en:p1:0",
+          "pmkmy-og-en:p4:1",
+          "pmkmy-og-en:p1:0",
+          "pmkmy-og-en:p4:0",
+          "pmkmy-faq-en:p5:3"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en30",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Yes, Small and Marginal Farmers (SMFs) have the option to pay their voluntary contribution to the PM-KMY scheme directly from the financial benefits received under the PM-KISAN Scheme [1][2]. To do this, eligible farmers must sign and submit an enrolment-cum-auto-debit-mandate form to consent to the auto-debiting of their bank accounts where PM-Kisan benefits are credited [1][2][3].",
+        "cited": [
+          1,
+          2,
+          3
+        ],
+        "latency_s": 12.66,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-og-en:p4:1",
+          "pmkmy-faq-en:p4:1",
+          "pmkmy-faq-en:p4:2",
+          "pmkmy-og-en:p6:3",
+          "pmkmy-faq-en:p8:1",
+          "pmkmy-faq-en:p8:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en31",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "No, there is no fee for enrolment in the PM Kisan Maan-Dhan Yojana at Common Service Centres (CSCs) [1]. The enrolment process is completely free of cost, and farmers are not required to make any payment at the CSC [1]. This is confirmed in the FAQs, which state that applicant farmers or their spouses shall not have to pay any charge for the purpose [3].",
+        "cited": [
+          1,
+          3
+        ],
+        "latency_s": 9.63,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-sf-en:p2:1",
+          "pmksy-mi-guidelines-en:p56:5",
+          "pmkmy-faq-en:p6:1",
+          "pmkmy-faq-en:p6:0",
+          "pmkmy-og-en:p6:1",
+          "pmkmy-og-en:p1:2"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en32",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "No, there is no provision for commutation of pension under the PM-KMY scheme [1]. The operational guidelines explicitly state that there is no provision for commutation of pension under any circumstances [4].",
+        "cited": [
+          1,
+          4
+        ],
+        "latency_s": 12.79,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-faq-en:p8:1",
+          "pmkmy-og-en:p11:1",
+          "pmkmy-faq-en:p1:1",
+          "pmkmy-og-en:p11:2",
+          "pmkmy-faq-en:p8:0",
+          "pmkmy-og-en:p4:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en33",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "No, a farmer owning more than 2 hectares of cultivable land is not eligible to join the PM-KMY scheme [1]. The scheme is specifically designed for Small and Marginal Farmers who own cultivable land up to 2 hectares [2]. Land holding is a mandatory criterion for eligibility, and those exceeding this limit are excluded [1].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 12.7,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-faq-en:p3:1",
+          "pmkmy-faq-en:p1:0",
+          "pmkisan-og-orig-en:p10:1",
+          "pmkisan-og-orig-en:p1:1",
+          "pmkisan-faq-en:p3:0",
+          "pmkmy-faq-en:p1:2"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en34",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "If contributions remain unpaid for a period of six months, the account status is changed to a 'dormant account' [1][3]. For dormant accounts, no further demand for payment is raised [1][3]. However, suitable SMS alerts or notices are sent for a period of three years from the date of the first unpaid contribution [3]. The subscriber is still allowed to regularize the account by paying the entire outstanding dues along with interest at the rate determined by the Government [3].",
+        "cited": [
+          1,
+          3
+        ],
+        "latency_s": 11.68,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmkmy-faq-en:p7:3",
+          "pmkmy-og-en:p10:0",
+          "pmkmy-og-en:p11:0",
+          "pmkmy-faq-en:p7:0",
+          "pmkmy-faq-en:p8:1",
+          "pmkmy-faq-en:p7:2"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en35",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The total size of the Agriculture Infrastructure Fund is Rs. 1,00,000 crore [1]. This financing facility is provided for funding Agriculture Infrastructure Projects at farm-gate and aggregation points [1]. The fund is to be provided by banks and financial institutions as loans to eligible beneficiaries [3].",
+        "cited": [
+          1,
+          3
+        ],
+        "latency_s": 10.65,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "aif-og-en:p3:1",
+          "aif-og-en:p10:0",
+          "aif-og-en:p7:0",
+          "aif-og-en:p17:0",
+          "aif-og-en:p15:0",
+          "aif-og-en:p3:2"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en36",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Eligible projects under the Agriculture Infrastructure Fund include Post Harvest Management Projects such as supply chain services, warehouses, silos, pack houses, assaying units, sorting and grading units, cold chains, logistics facilities, primary processing centers, and ripening chambers [3]. The scheme also covers viable projects for building community farming assets, including organic inputs production, bio stimulant production units, and infrastructure for smart and precision agriculture [2][3]. Additionally, eligible projects include those providing supply chain infrastructure for clusters of crops (including export clusters) and projects promoted by Central, State, or Local Governments or their agencies under Public-Private Partnerships (PPP) for community farming assets or post-harvest management [2].",
+        "cited": [
+          2,
+          3
+        ],
+        "latency_s": 12.13,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.5,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "aif-og-en:p3:1",
+          "aif-og-en:p7:0",
+          "aif-og-en:p6:1",
+          "aif-og-en:p6:0",
+          "aif-og-en:p2:0",
+          "aif-og-en:p3:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en37",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Credit guarantee coverage is available for eligible borrowers for a loan up to Rs. 2 crore [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.48,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "aif-og-en:p6:0",
+          "aif-og-en:p14:0",
+          "aif-og-en:p8:0",
+          "aif-og-en:p5:2",
+          "aif-og-en:p9:0",
+          "aif-og-en:p8:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en38",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The moratorium period for repayment under the Agriculture Infrastructure Fund can vary, but it has a minimum of 6 months and a maximum of 2 years [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.56,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "aif-og-en:p5:1",
+          "aif-og-en:p3:1",
+          "aif-og-en:p3:0",
+          "aif-og-en:p5:2",
+          "aif-og-en:p2:0",
+          "aif-og-en:p1:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en39",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Under the Agriculture Infrastructure Fund, loans are provided to Primary Agricultural Credit Societies (PACS), Marketing Cooperative Societies, Farmer Producer Organizations (FPOs), Self Help Groups (SHG), Farmers, Joint Liability Groups (JLG), Multipurpose Cooperative Societies, Agri-entrepreneurs, Startups, and Public Private Partnership (PPP) projects sponsored by Central/State agencies or Local Bodies [6]. The scheme also specifically targets Primary Agricultural Cooperative Societies, Farmers Producer Organizations, Agriculture entrepreneurs, and Start-ups for funding projects at farm-gate and aggregation points [1].",
+        "cited": [
+          1,
+          6
+        ],
+        "latency_s": 10.68,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.5,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "aif-og-en:p3:1",
+          "aif-og-en:p4:2",
+          "aif-og-en:p3:0",
+          "aif-og-en:p8:0",
+          "aif-og-en:p10:0",
+          "aif-og-en:p7:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en40",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Uttar Pradesh has been allocated a financing facility of INR 12,831 Crore under the Agriculture Infrastructure Fund [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.49,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "aif-og-en:p16:0",
+          "aif-og-en:p5:1",
+          "aif-og-en:p5:2",
+          "aif-og-en:p3:1",
+          "aif-og-en:p3:0",
+          "aif-og-en:p1:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en41",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The Agriculture Infrastructure Fund scheme will be operational from 2020-21 to 2029-30 [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.5,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "aif-og-en:p5:1",
+          "aif-og-en:p3:0",
+          "aif-og-en:p3:1",
+          "aif-og-en:p4:0",
+          "aif-og-en:p1:0",
+          "aif-og-en:p13:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en42",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Under the Agriculture Infrastructure Fund, 24% of the total grants-in-aid must be utilized for SC/ST entrepreneurs [1]. This allocation is specifically divided into 16% for SC entrepreneurs and 8% for ST entrepreneurs [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.55,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "aif-og-en:p10:0",
+          "aif-og-en:p5:0",
+          "pmksy-mi-guidelines-en:p20:0",
+          "pmksy-mi-guidelines-en:p56:2",
+          "aif-og-en:p5:2",
+          "pmksy-mi-guidelines-en:p5:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en43",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Under the PMKSY micro irrigation scheme, the subsidy for small and marginal farmers is 55% of the cost [2]. This assistance is available for all types of drip irrigation systems, including on-line and in-line systems [1]. The exact subsidy amount depends on the crop spacing and the area of the land, with a maximum limit of 5 hectares per beneficiary [1].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 20.74,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.5,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-mi-guidelines-en:p13:2",
+          "pmksy-faq-en:p3:2",
+          "pmksy-mi-guidelines-en:p12:3",
+          "pmksy-mi-guidelines-en:p14:1",
+          "pmksy-mi-guidelines-en:p13:0",
+          "pmksy-mi-guidelines-en:p13:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en44",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The maximum area for micro irrigation subsidy is limited to an overall ceiling of 5 hectares per beneficiary [2][4]. This limit applies even if the beneficiary's farms are located at different places or have different water sources [1][4].",
+        "cited": [
+          1,
+          2,
+          4
+        ],
+        "latency_s": 11.58,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.3333333333333333,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-mi-guidelines-en:p13:2",
+          "pmksy-mi-guidelines-en:p7:0",
+          "pmksy-mi-guidelines-en:p11:4",
+          "pmksy-mi-guidelines-en:p11:3",
+          "pmksy-mi-guidelines-en:p16:0",
+          "pmksy-mi-guidelines-en:p21:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en45",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "For North Eastern and Himalayan states, the subsidy amount is shared in the ratio of 90:10 between the Central and State Governments [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 10.56,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-mi-guidelines-en:p27:1",
+          "pmksy-mi-guidelines-en:p7:0",
+          "pmksy-mi-guidelines-en:p6:3",
+          "pmksy-mi-guidelines-en:p14:3",
+          "pmksy-mi-guidelines-en:p4:2",
+          "pmksy-mi-guidelines-en:p4:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en46",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The GST rate on Micro Irrigation systems is 12% [1][2]. This rate was established vide notification no. 6/2018-Central Tax (Rate) dated 25th January, 2018, by the Ministry of Finance [1][2].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 14.63,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-faq-en:p5:1",
+          "pmksy-faq-en:p5:0",
+          "pmksy-mi-guidelines-en:p16:0",
+          "pmksy-mi-guidelines-en:p22:0",
+          "pmksy-mif-bi:p1:1",
+          "pmksy-mi-guidelines-en:p13:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en47",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "A micro irrigation company must provide free after-sales service for at least three years from the date of installation of the system [1][2][3]. During this warranty period, the company is required to repair or replace any components found to have manufacturing or workmanship defects at no cost to the farmer [1].",
+        "cited": [
+          1,
+          2,
+          3
+        ],
+        "latency_s": 11.76,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-mi-guidelines-en:p23:1",
+          "pmksy-mi-guidelines-en:p22:1",
+          "pmksy-mi-guidelines-en:p7:1",
+          "pmksy-mi-guidelines-en:p21:3",
+          "pmksy-mi-guidelines-en:p22:3",
+          "pmksy-mi-guidelines-en:p23:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en48",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The corpus of the Micro Irrigation Fund created with NABARD is Rs. 5000 crore [1]. This fund was established during 2017-18 [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 12.93,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-mif-bi:p1:0",
+          "pmksy-mif-bi:p1:2",
+          "pmksy-mif-bi:p1:1",
+          "pmksy-mif-bi:p2:0",
+          "pmksy-mi-guidelines-en:p4:1",
+          "aif-og-en:p7:1"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "en49",
+        "type": "en",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The total outlay for the Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) is Rs.50,000 crore over a period of five years [1].",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.52,
+        "refused": false,
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-faq-en:p1:1",
+          "pmksy-mi-guidelines-en:p7:1",
+          "pmksy-mi-guidelines-en:p7:2",
+          "pmksy-mif-bi:p1:0",
+          "pmksy-mi-guidelines-en:p11:3",
+          "pmksy-mi-guidelines-en:p11:4"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "hi01",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "पीएम-किसान योजना के तहत सभी भूमिधारक किसान परिवारों को प्रति वर्ष ₹6000 की वित्तीय सहायता दी जाती है [1][2]। यह राशि चार-चार माह के अंतराल पर तीन बराबर किस्तों में, यानी हर किस्त में ₹2000, के रूप में दी जाती है [1][3]।",
+        "cited": [
+          1,
+          2,
+          3
+        ],
+        "latency_s": 0.58,
+        "refused": false,
+        "rewrite": "PM-KISAN amount per family per year",
+        "hit_ids": [
+          "pmkisan-faq-en:p1:2",
+          "pmkisan-og-orig-en:p1:1",
+          "pmkisan-faq-en:p2:1",
+          "pmkisan-grievance-en:p1:1",
+          "pmkisan-og-en:p2:0",
+          "pmkisan-refund-en:p1:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi02",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "पीएम-किसान योजना के तहत 'परिवार' की परिभाषा है: \"पति, पत्नी और अल्पवयस्क बच्चे जिसके नाम पर संबंधित राज्य/केंद्र शासित प्रदेश की भूमि रिकॉर्ड के अनुसार खेती योग्य भूमि हो\" [2]।\n\nलाभ की पहचान और गणना के लिए मौजूदा भूमि स्वामित्व प्रणाली का उपयोग किया जाएगा [2]।",
+        "cited": [
+          2
+        ],
+        "latency_s": 0.53,
+        "refused": false,
+        "rewrite": "PM-KISAN family definition query for Indian government scheme guidelines.",
+        "hit_ids": [
+          "pmkisan-og-en:p2:0",
+          "pmkisan-og-en:p2:1",
+          "pmkisan-og-orig-en:p1:1",
+          "pmkisan-faq-en:p4:0",
+          "pmkisan-og-orig-en:p1:0",
+          "pmkisan-og-en:p6:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi03",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "किसान मान धन योजना में पात्र किसानों को 60 वर्ष की आयु पूरी होने पर प्रति माह ₹3,000 की निश्चित पेंशन दी जाती है [1][2]। यह पेंशन जीवन बीमा निगम (LIC) द्वारा प्रबंधित पेंशन फंड से भुगतान की जाती है [1]।",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 0.4,
+        "refused": false,
+        "rewrite": "PM Kisan Maan-Dhan Yojana pension amount query for Indian government scheme guidelines.",
+        "hit_ids": [
+          "pmkmy-sf-en:p1:0",
+          "pmkmy-og-en:p1:1",
+          "pmkmy-og-en:p12:1",
+          "pmkmy-og-en:p1:0",
+          "pmkmy-og-en:p2:2",
+          "pmkmy-faq-en:p1:0"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi04",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "मान धन योजना में शामिल होने के लिए किसान की उम्र 18 वर्ष से लेकर 40 वर्ष तक होनी चाहिए [1][4]। यह योजना 18 से 40 वर्ष की आयु वर्ग के लिए स्वैच्छिक और योगदान आधारित पेंशन योजना है [1][5]।",
+        "cited": [
+          1,
+          4,
+          5
+        ],
+        "latency_s": 0.38,
+        "refused": false,
+        "rewrite": "PM Kisan Maan-Dhan Yojana age limit query for Indian government agriculture scheme guidelines.",
+        "hit_ids": [
+          "pmkmy-og-en:p1:0",
+          "pmkmy-og-en:p1:1",
+          "pmkmy-sf-en:p1:0",
+          "pmkmy-og-en:p3:0",
+          "pmkmy-faq-en:p1:0",
+          "pmkmy-sf-en:p1:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.6666666666666666,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi05",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "मान धन योजना का पेंशन कोष प्रबंधक भारत जीवन बीमा निगम (LIC) है [2]। LIC पेंशन भुगतान के लिए भी जिम्मेदार है [2][3]।",
+        "cited": [
+          2,
+          3
+        ],
+        "latency_s": 7.54,
+        "refused": false,
+        "rewrite": "PM Kisan Maan-Dhan Yojana pension fund manager query",
+        "hit_ids": [
+          "pmkmy-sf-en:p1:0",
+          "pmkmy-faq-en:p4:1",
+          "pmkmy-og-en:p4:1",
+          "pmkmy-og-en:p11:2",
+          "pmkmy-faq-en:p1:0",
+          "pmkmy-og-en:p6:3"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi06",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "प्रधानमंत्री कृषि सिंचाई योजना (PMKSY) के लिए पाँच वर्षों में कुल 50,000 करोड़ रुपये का बजट मंजूर किया गया है [1]।",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.55,
+        "refused": false,
+        "rewrite": "PMKSY budget for 5 years?",
+        "hit_ids": [
+          "pmksy-faq-en:p1:1",
+          "pmksy-mi-guidelines-en:p7:2",
+          "pmksy-mi-guidelines-en:p7:1",
+          "pmksy-mi-guidelines-en:p28:2",
+          "pmksy-mi-guidelines-en:p11:4",
+          "pmksy-mi-guidelines-en:p28:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi07",
+        "type": "cross",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "छोटे और सीमांत किसानों को ड्रिप सिंचाई पर 55% की सहायता (सब्सिडी) मिलती है [1]।",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.62,
+        "refused": false,
+        "rewrite": "drip irrigation subsidy percentage for small and marginal farmers PMKSY Per Drop More Crop micro irrigation guidelines India",
+        "hit_ids": [
+          "pmksy-faq-en:p3:2",
+          "pmksy-faq-en:p5:1",
+          "pmksy-mi-guidelines-en:p13:2",
+          "pmksy-mi-guidelines-en:p27:1",
+          "pmksy-mi-guidelines-en:p3:0",
+          "pmksy-mi-guidelines-en:p1:0"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi08",
+        "type": "cross",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "पीएम किसान लाभार्थी को किसान क्रेडिट कार्ड (KCC) के लिए बैंक शाखा में आवेदन फॉर्म भरना होता है, जिसमें बैंक का नाम, शाखा, और आवश्यक क्रेडिट सीमा (Rs. 6 लाख या उससे अधिक) का उल्लेख करना होता है [3][5]। आवेदन में आवेदक के विवरण और यदि वे प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY) या प्रधानमंत्री जीवन ज्योति बीमा योजना (PJJBY) में शामिल नहीं हैं, तो इन योजनाओं में शामिल होने की सहमति (consent) देनी होती है [3][5]। Rs. 6 लाख तक की क्रेडिट सीमा वाले लाभार्थियों को दिए गए जानकारी के आधार पर सीधे KCC जारी किया जाता है, जबकि Rs. 7.6 लाख से अधिक सीमा के लिए गिरवी (mortage) की कानूनी प्रक्रिया पूरी होने पर ही सीमा स्वीकृत होती है [4]। बैंक को आवेदन प्राप्त होने के 4 दिनों के भीतर KCC जारी करने का निर्देश दिया गया है [1]।",
+        "cited": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "latency_s": 12.97,
+        "refused": false,
+        "rewrite": "PM-KISAN beneficiary information required for Kisan Credit Card (KCC) application guidelines in India.",
+        "hit_ids": [
+          "kcc-en:p1:1",
+          "kcc-en:p2:0",
+          "kcc-form-en:p1:0",
+          "kcc-en:p4:0",
+          "kcc-en:p9:0",
+          "kcc-en:p2:2"
+        ],
+        "correct": false,
+        "has_citation": true,
+        "citation_precision": 0.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi09",
+        "type": "cross",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "कृषि अवसंरचना कोष (एग्रीकल्चर इंफ्रास्ट्रक्चर फंड) का कुल आकार 1,00,000 करोड़ रुपये है [1]। यह राशि बैंकों और वित्तीय संस्थाओं द्वारा ऋण के रूप में प्रदान की जाएगी [3]।",
+        "cited": [
+          1,
+          3
+        ],
+        "latency_s": 11.62,
+        "refused": false,
+        "rewrite": "Agriculture Infrastructure Fund total size?",
+        "hit_ids": [
+          "aif-og-en:p3:1",
+          "aif-og-en:p10:0",
+          "aif-og-en:p7:0",
+          "aif-og-en:p17:0",
+          "aif-og-en:p15:0",
+          "aif-og-en:p3:2"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi10",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "नाबार्ड के साथ माइक्रो इरिगेशन फंड का कॉर्पस 5000 करोड़ रुपये का बनाया गया है [1]। यह फंड 2017-18 के दौरान स्थापित किया गया था [1]।",
+        "cited": [
+          1
+        ],
+        "latency_s": 12.55,
+        "refused": false,
+        "rewrite": "Micro irrigation fund NABARD amount in crores?",
+        "hit_ids": [
+          "pmksy-mif-bi:p1:0",
+          "pmksy-mif-bi:p1:2",
+          "pmksy-mif-bi:p1:1",
+          "pmksy-mif-bi:p2:0",
+          "pmksy-mi-guidelines-en:p4:1",
+          "aif-og-en:p7:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi11",
+        "type": "cross",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "अगर पीएम किसान सूची में किसान का नाम नहीं है, तो वह अपने जिले के जिला स्तरीय शिकायत निवारण निगरानी समिति (District Level Grievance Redressal Monitoring Committee) से संपर्क करके अपने नाम को लाभार्थी सूची में शामिल करने के लिए आवेदन कर सकता है [6]। इसके अलावा, किसान पीएम किसान वेब पोर्टल (www.pmkisan.gov.in) पर उपलब्ध 'फार्मर्स कॉर्नर' (Farmers' Corner) के माध्यम से भी अपनी स्थिति जांच सकते हैं या नए किसान के पंजीकरण के लिंक का उपयोग कर सकते हैं [6]।",
+        "cited": [
+          6
+        ],
+        "latency_s": 12.74,
+        "refused": false,
+        "rewrite": "Where to file complaint if not listed in PM-KISAN scheme?",
+        "hit_ids": [
+          "pmkisan-og-orig-en:p3:3",
+          "pmkisan-og-orig-en:p7:0",
+          "pmkisan-og-orig-en:p7:1",
+          "pmkisan-og-en:p10:0",
+          "pmkisan-aadhaar-en:p3:0",
+          "pmkisan-faq-en:p5:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi12",
+        "type": "cross",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "नहीं, पिछले आकलन वर्ष में आयकर (Income Tax) जमा करने वाले किसानों को पीएम-किसान योजना का लाभ नहीं मिलेगा [1]।",
+        "cited": [
+          1
+        ],
+        "latency_s": 13.75,
+        "refused": true,
+        "rewrite": "Does a farmer who pays income tax qualify for PM-KISAN?",
+        "hit_ids": [
+          "pmkisan-og-en:p3:0",
+          "pmkmy-og-en:p2:2",
+          "pmkisan-faq-en:p5:2",
+          "pmkmy-sf-en:p2:0",
+          "pmkisan-refund-en:p1:0",
+          "pmkisan-grievance-en:p1:0"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi13",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "नहीं, पीएम किसान मान-धन योजना में नामांकन के लिए कोई शुल्क देना नहीं होता है। योजना के तहत नामांकन पूर्णतः निःशुल्क है और किसानों को सीएससी केंद्रों पर इसके लिए कोई भुगतान करने की आवश्यकता नहीं होती है [1]।",
+        "cited": [
+          1
+        ],
+        "latency_s": 10.75,
+        "refused": false,
+        "rewrite": "PM-KMY enrollment fee requirement?",
+        "hit_ids": [
+          "pmkmy-sf-en:p2:1",
+          "pmkmy-og-en:p6:3",
+          "pmkmy-faq-en:p7:0",
+          "pmkmy-og-en:p10:2",
+          "pmkmy-og-en:p4:0",
+          "pmkmy-faq-en:p8:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi14",
+        "type": "cross",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "एग्रीकल्चर इंफ्रास्ट्रक्चर फंड के तहत फार्म-गेट और एग्रीगेशन पॉइंट्स (जैसे प्राथमिक कृषि सहकारी समितियां, किसान उत्पादक संगठन, कृषि उद्यमी और स्टार्ट-अप्स) पर कृषि इंफ्रास्ट्रक्चर परियोजनाओं के लिए वित्त पोषण दिया जाता है [6]। इस योजना का मुख्य उद्देश्य पोस्ट-हार्वस्ट मैनेजमेंट इंफ्रास्ट्रक्चर और कम्युनिटी फार्मिंग एसेट्स में निवेश के लिए व्यवहार्य परियोजनाओं को प्रोत्साहित करना है [6]।",
+        "cited": [
+          6
+        ],
+        "latency_s": 12.8,
+        "refused": false,
+        "rewrite": "Agriculture Infrastructure Fund loan projects eligibility criteria",
+        "hit_ids": [
+          "aif-og-en:p9:1",
+          "aif-og-en:p14:0",
+          "aif-og-en:p6:0",
+          "aif-og-en:p2:0",
+          "aif-og-en:p8:1",
+          "aif-og-en:p3:1"
+        ],
+        "correct": false,
+        "has_citation": true,
+        "citation_precision": 0.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hi15",
+        "type": "hi",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "मान धन योजना में किसान का मासिक अंशदान उनकी प्रवेश आयु (entry age) के आधार पर ₹55 से ₹200 के बीच होता है [4]। उदाहरण के लिए, 18 वर्ष की आयु पर प्रवेश करने वाले किसान को ₹55 और 40 वर्ष की आयु पर प्रवेश करने वाले किसान को ₹200 प्रति माह देना होता है [4]। सरकार भी किसान के अंशदान के बराबर राशि का योगदान देती है [4][6]।",
+        "cited": [
+          4,
+          6
+        ],
+        "latency_s": 15.75,
+        "refused": false,
+        "rewrite": "PM-KMY monthly contribution amount for farmers?",
+        "hit_ids": [
+          "pmkmy-og-en:p1:1",
+          "pmkmy-faq-en:p1:0",
+          "pmkmy-og-en:p6:3",
+          "pmkmy-og-en:p5:0",
+          "pmkmy-faq-en:p4:2",
+          "pmkmy-og-en:p1:0"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.5,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hg01",
+        "type": "hinglish",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "PM-KISAN scheme ke tehat kisan parivar ko saal mein Rs.6000/- milte hain [1][5]. Yeh amount teen barabar installment mein har chaar mahine baad direct bank account mein transfer kiya jata hai [6].",
+        "cited": [
+          1,
+          5,
+          6
+        ],
+        "latency_s": 12.66,
+        "refused": false,
+        "rewrite": "PM-KISAN annual payment amount per farmer?",
+        "hit_ids": [
+          "pmkisan-refund-en:p1:1",
+          "pmkisan-grievance-en:p1:1",
+          "pmkisan-faq-en:p5:2",
+          "pmkmy-sf-en:p2:0",
+          "pmkisan-og-en:p2:0",
+          "pmkisan-og-orig-en:p1:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 0.6666666666666666,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hg02",
+        "type": "hinglish",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Kisan Credit Card (KCC) banwane ke liye aapko apne bank branch mein jaakar ek page ka form bharna hoga [4]. Iske saath aapko apne land record (zameen ke kagaz) ki copies le jaani chahiye [4]. Patwaris aapko in land record documents ki copies dekar aapki madad kar sakte hain taaki KCC limit sanction hone mein koi dikkat na ho [4].",
+        "cited": [
+          4
+        ],
+        "latency_s": 12.81,
+        "refused": false,
+        "rewrite": "Documents required for Kisan Credit Card (KCC) application in India.",
+        "hit_ids": [
+          "kcc-form-en:p1:3",
+          "kcc-en:p1:1",
+          "kcc-en:p1:0",
+          "kcc-en:p5:1",
+          "kcc-form-en:p1:0",
+          "kcc-en:p9:3"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hg03",
+        "type": "hinglish",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Chote aur marginal kisanon ko drip irrigation ke liye 55% subsidy milti hai [1]. Baaki kisanon ko 45% subsidy milti hai [1]. Yeh subsidy Central aur State Government ke beech 60:40 ke ratio mein share hoti hai, jabki North Eastern aur Himalayan states ke liye yeh ratio 90:10 hai [5].",
+        "cited": [
+          1,
+          5
+        ],
+        "latency_s": 10.62,
+        "refused": false,
+        "rewrite": "PMKSY Per Drop More Crop micro irrigation subsidy for small farmers",
+        "hit_ids": [
+          "pmksy-faq-en:p3:2",
+          "pmksy-faq-en:p5:1",
+          "pmksy-mi-guidelines-en:p10:0",
+          "pmksy-faq-en:p2:0",
+          "pmksy-mi-guidelines-en:p27:1",
+          "pmksy-mi-guidelines-en:p13:2"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hg04",
+        "type": "hinglish",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "PM Kisan Maan-Dhan Yojana ke tehat, 60 saal ki umar par har eligible chote aur marginal kisan ko mahine ke Rs. 3,000/- ki fixed pension milti hai [1][2]. Yeh pension tab tak milta hai jab tak kisan 60 saal ka na ho jaye [1].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 13.67,
+        "refused": false,
+        "rewrite": "PM Kisan Maan-Dhan Yojana pension amount",
+        "hit_ids": [
+          "pmkmy-sf-en:p1:0",
+          "pmkmy-faq-en:p1:0",
+          "pmkmy-og-en:p1:1",
+          "pmkmy-og-en:p6:3",
+          "pmkmy-faq-en:p8:1",
+          "pmkmy-og-en:p11:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "hg05",
+        "type": "hinglish",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "Agar PM-KISAN ka paisa galti se aaya hai, toh aap apne destination bank se request karein ki wo transaction reverse karein [2]. Bank wapas aane wale paise ko apne alag account mein deposit karega aur beneficiary ke UTR aur IIN ke saath PAO ko bhejega [2]. Iske alawa, aap State Government ki madad se Bharatkosh.gov.in portal ke through bhi paisa wapas kar sakte hain [1]. Paisa wapas karne ke baad State Government aapki details ko beneficiary list se delete kar dega [1].",
+        "cited": [
+          1,
+          2
+        ],
+        "latency_s": 11.75,
+        "refused": false,
+        "rewrite": "PM-KISAN money received by mistake how to return?",
+        "hit_ids": [
+          "pmkisan-refund-en:p2:0",
+          "pmkisan-refund-en:p1:2",
+          "pmkisan-refund-en:p1:1",
+          "pmkisan-og-en:p12:0",
+          "pmkisan-og-orig-en:p9:0",
+          "pmkmy-faq-en:p4:1"
+        ],
+        "correct": true,
+        "has_citation": true,
+        "citation_precision": 1.0,
+        "context_has_gold": true,
+        "lang_ok": true
+      },
+      {
+        "id": "un01",
+        "type": "unanswerable",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The provided sources do not contain information about the Minimum Support Price (MSP) for wheat for the 2025-26 rabi season. The sources cover PMKSY micro-irrigation guidelines, PM Kisan Maan-Dhan operational details, and PM-KISAN scheme implementation. Please contact your district agriculture office for the latest MSP rates.",
+        "cited": [],
+        "latency_s": 12.72,
+        "refused": true,
+        "correct": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-mi-guidelines-en:p31:0",
+          "pmksy-faq-en:p3:0",
+          "pmkmy-og-en:p26:2",
+          "pmkisan-refund-en:p1:0",
+          "pmksy-mi-guidelines-en:p43:2",
+          "pmksy-mi-guidelines-en:p1:0"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "un02",
+        "type": "unanswerable",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The provided sources do not contain information on how to claim crop insurance under the Pradhan Mantri Fasal Bima Yojana (PMFBY) after hailstorm damage [2][4]. The sources only mention that PMFBY databases are used for registering farmers in the PM-KISAN scheme [2][4]. Please contact your district agriculture office for specific details on crop insurance claims.",
+        "cited": [
+          2,
+          4
+        ],
+        "latency_s": 9.59,
+        "refused": true,
+        "correct": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-faq-en:p3:0",
+          "pmkisan-og-orig-en:p6:1",
+          "pmksy-mi-guidelines-en:p20:2",
+          "pmkisan-og-en:p9:1",
+          "pmksy-faq-en:p3:2",
+          "pmksy-mi-guidelines-en:p13:2"
+        ],
+        "rewrite": null
+      },
+      {
+        "id": "un03",
+        "type": "unanswerable",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "प्रदान किए गए स्रोतों [1] से [6] में पीएम कुसुम योजना (PM-KUSUM) या सोलर पंप सब्सिडी से संबंधित कोई जानकारी नहीं है। इन स्रोतों में केवल पीएम-किसान, पीएम किसान मान-धन योजना और कृषि ऋण कार्ड के बारे में बताया गया है। कृपया इस जानकारी के लिए अपने जिला कृषि कार्यालय से संपर्क करें।",
+        "cited": [
+          1,
+          6
+        ],
+        "latency_s": 15.71,
+        "refused": true,
+        "rewrite": "PM KUSUM scheme solar pump subsidy amount",
+        "hit_ids": [
+          "pmkisan-refund-en:p1:1",
+          "pmkisan-og-en:p2:0",
+          "pmkmy-og-en:p1:1",
+          "pmkisan-grievance-en:p1:1",
+          "pmkmy-faq-en:p4:2",
+          "pmkmy-og-en:p5:0"
+        ],
+        "correct": true,
+        "lang_ok": true
+      },
+      {
+        "id": "un04",
+        "type": "unanswerable",
+        "model": "qwen/qwen3.8-27b",
+        "answer": "The provided sources do not contain information about the price of DAP fertilizer. The documents only list indicative prices for irrigation components like sand filters, hydro cyclone filters, and fertilizer tanks [1]. Please contact your district agriculture office for current fertilizer prices.",
+        "cited": [
+          1
+        ],
+        "latency_s": 27.71,
+        "refused": true,
+        "correct": true,
+        "lang_ok": true,
+        "hit_ids": [
+          "pmksy-mi-guidelines-en:p53:0",
+          "pmksy-mi-guidelines-en:p40:0",
+          "pmksy-mi-guidelines-en:p58:1",
+          "pmksy-mi-guidelines-en:p50:0",
+          "pmksy-mi-guidelines-en:p43:0",
+          "pmksy-mi-guidelines-en:p44:0"
+        ],
+        "rewrite": null
+      }
+    ]
+  }
 }
