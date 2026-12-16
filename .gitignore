@@ -1,0 +1,12 @@
+# secrets
+.env
+# local environments / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tessdata/
+# raw PDFs are re-downloadable (python -m krishi_rag.download)
+data/raw/
+# experimental indexes (only the default index is shipped)
+data/index-*/

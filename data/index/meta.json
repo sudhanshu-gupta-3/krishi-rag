@@ -1,0 +1,7 @@
+{
+  "embed_model": "intfloat/multilingual-e5-small",
+  "n_chunks": 553,
+  "dim": 384,
+  "chunk_chars": 900,
+  "chunk_overlap": 150
+}

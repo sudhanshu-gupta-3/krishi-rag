@@ -1,0 +1,1170 @@
+{
+  "embed_model": "intfloat/multilingual-e5-base",
+  "n_chunks": 553,
+  "retrieval": [
+    {
+      "mode": "bm25",
+      "all": {
+        "n": 69,
+        "hit@1": 0.7246376811594203,
+        "hit@3": 0.8115942028985508,
+        "hit@5": 0.8695652173913043,
+        "mrr@10": 0.7762479871175524
+      },
+      "by_type": {
+        "en": {
+          "n": 49,
+          "hit@1": 0.8163265306122449,
+          "hit@3": 0.9183673469387755,
+          "hit@5": 0.9795918367346939,
+          "mrr@10": 0.8758503401360543
+        },
+        "hi": {
+          "n": 9,
+          "hit@1": 0.7777777777777778,
+          "hit@3": 0.8888888888888888,
+          "hit@5": 1.0,
+          "mrr@10": 0.837037037037037
+        },
+        "cross": {
+          "n": 6,
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0,
+          "mrr@10": 0.0
+        },
+        "hinglish": {
+          "n": 5,
+          "hit@1": 0.6,
+          "hit@3": 0.6,
+          "hit@5": 0.6,
+          "mrr@10": 0.6222222222222222
+        }
+      },
+      "latency_ms": 0.9374492751110507,
+      "rows": [
+        {
+          "id": "en01",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en02",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en03",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en04",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en09",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en10",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en11",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en12",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en13",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en17",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en18",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en19",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en20",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en21",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en22",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en23",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en24",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en25",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en26",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en27",
+          "type": "en",
+          "rank": 3
+        },
+        {
+          "id": "en28",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en29",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en30",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en31",
+          "type": "en",
+          "rank": 3
+        },
+        {
+          "id": "en32",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en33",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en34",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en35",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en36",
+          "type": "en",
+          "rank": 4
+        },
+        {
+          "id": "en37",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en38",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en39",
+          "type": "en",
+          "rank": null
+        },
+        {
+          "id": "en40",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en41",
+          "type": "en",
+          "rank": 4
+        },
+        {
+          "id": "en42",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en43",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en44",
+          "type": "en",
+          "rank": 4
+        },
+        {
+          "id": "en45",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en46",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en47",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en48",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en49",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "hi01",
+          "type": "hi",
+          "rank": 5
+        },
+        {
+          "id": "hi02",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi03",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi04",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi05",
+          "type": "hi",
+          "rank": 3
+        },
+        {
+          "id": "hi06",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi07",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi08",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi09",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi10",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi11",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi12",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi13",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi14",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi15",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hg01",
+          "type": "hinglish",
+          "rank": 9
+        },
+        {
+          "id": "hg02",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg03",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg04",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg05",
+          "type": "hinglish",
+          "rank": null
+        }
+      ]
+    },
+    {
+      "mode": "dense",
+      "all": {
+        "n": 69,
+        "hit@1": 0.7391304347826086,
+        "hit@3": 0.8985507246376812,
+        "hit@5": 0.9130434782608695,
+        "mrr@10": 0.8128019323671499
+      },
+      "by_type": {
+        "en": {
+          "n": 49,
+          "hit@1": 0.8571428571428571,
+          "hit@3": 0.9795918367346939,
+          "hit@5": 0.9795918367346939,
+          "mrr@10": 0.9081632653061226
+        },
+        "hi": {
+          "n": 9,
+          "hit@1": 0.5555555555555556,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.7592592592592592
+        },
+        "cross": {
+          "n": 6,
+          "hit@1": 0.16666666666666666,
+          "hit@3": 0.3333333333333333,
+          "hit@5": 0.3333333333333333,
+          "mrr@10": 0.25
+        },
+        "hinglish": {
+          "n": 5,
+          "hit@1": 0.6,
+          "hit@3": 0.6,
+          "hit@5": 0.8,
+          "mrr@10": 0.65
+        }
+      },
+      "latency_ms": 65.48666376856737,
+      "rows": [
+        {
+          "id": "en01",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en02",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en03",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en04",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en09",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en10",
+          "type": "en",
+          "rank": 3
+        },
+        {
+          "id": "en11",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en12",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en13",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en17",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en18",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en19",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en20",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en21",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en22",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en23",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en24",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en25",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en26",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en27",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en28",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en29",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en30",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en31",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en32",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en33",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en34",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en35",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en36",
+          "type": "en",
+          "rank": 3
+        },
+        {
+          "id": "en37",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en38",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en39",
+          "type": "en",
+          "rank": null
+        },
+        {
+          "id": "en40",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en41",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en42",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en43",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en44",
+          "type": "en",
+          "rank": 3
+        },
+        {
+          "id": "en45",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en46",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en47",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en48",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en49",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "hi01",
+          "type": "hi",
+          "rank": 3
+        },
+        {
+          "id": "hi02",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi03",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi04",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi05",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi06",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi07",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi08",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi09",
+          "type": "cross",
+          "rank": 1
+        },
+        {
+          "id": "hi10",
+          "type": "hi",
+          "rank": 2
+        },
+        {
+          "id": "hi11",
+          "type": "cross",
+          "rank": 2
+        },
+        {
+          "id": "hi12",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi13",
+          "type": "hi",
+          "rank": 2
+        },
+        {
+          "id": "hi14",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi15",
+          "type": "hi",
+          "rank": 2
+        },
+        {
+          "id": "hg01",
+          "type": "hinglish",
+          "rank": null
+        },
+        {
+          "id": "hg02",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg03",
+          "type": "hinglish",
+          "rank": 4
+        },
+        {
+          "id": "hg04",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg05",
+          "type": "hinglish",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "all": {
+        "n": 69,
+        "hit@1": 0.7681159420289855,
+        "hit@3": 0.8405797101449275,
+        "hit@5": 0.8695652173913043,
+        "mrr@10": 0.8126984126984128
+      },
+      "by_type": {
+        "en": {
+          "n": 49,
+          "hit@1": 0.8979591836734694,
+          "hit@3": 0.9591836734693877,
+          "hit@5": 0.9795918367346939,
+          "mrr@10": 0.9365889212827989
+        },
+        "hi": {
+          "n": 9,
+          "hit@1": 0.7777777777777778,
+          "hit@3": 0.8888888888888888,
+          "hit@5": 0.8888888888888888,
+          "mrr@10": 0.8444444444444444
+        },
+        "cross": {
+          "n": 6,
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0,
+          "mrr@10": 0.0
+        },
+        "hinglish": {
+          "n": 5,
+          "hit@1": 0.4,
+          "hit@3": 0.6,
+          "hit@5": 0.8,
+          "mrr@10": 0.5166666666666667
+        }
+      },
+      "latency_ms": 59.60029130379764,
+      "rows": [
+        {
+          "id": "en01",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en02",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en03",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en04",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en09",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en10",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en11",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en12",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en13",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en17",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en18",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en19",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en20",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en21",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en22",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en23",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en24",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en25",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en26",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en27",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en28",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en29",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en30",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en31",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en32",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en33",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en34",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en35",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en36",
+          "type": "en",
+          "rank": 4
+        },
+        {
+          "id": "en37",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en38",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en39",
+          "type": "en",
+          "rank": 7
+        },
+        {
+          "id": "en40",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en41",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en42",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en43",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en44",
+          "type": "en",
+          "rank": 2
+        },
+        {
+          "id": "en45",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en46",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en47",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en48",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "en49",
+          "type": "en",
+          "rank": 1
+        },
+        {
+          "id": "hi01",
+          "type": "hi",
+          "rank": 10
+        },
+        {
+          "id": "hi02",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi03",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi04",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi05",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi06",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi07",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi08",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi09",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi10",
+          "type": "hi",
+          "rank": 2
+        },
+        {
+          "id": "hi11",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi12",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi13",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hi14",
+          "type": "cross",
+          "rank": null
+        },
+        {
+          "id": "hi15",
+          "type": "hi",
+          "rank": 1
+        },
+        {
+          "id": "hg01",
+          "type": "hinglish",
+          "rank": null
+        },
+        {
+          "id": "hg02",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg03",
+          "type": "hinglish",
+          "rank": 4
+        },
+        {
+          "id": "hg04",
+          "type": "hinglish",
+          "rank": 1
+        },
+        {
+          "id": "hg05",
+          "type": "hinglish",
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {"id": "pmkisan-og-en", "scheme": "PM-KISAN", "lang": "en", "title": "PM-KISAN Revised Operational Guidelines", "url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf"},
+  {"id": "pmkisan-og-orig-en", "scheme": "PM-KISAN", "lang": "en", "title": "PM-KISAN Operational Guidelines", "url": "https://pmkisan.gov.in/Documents/OPERATIONAL GUIDELINES.pdf"},
+  {"id": "pmkisan-hi", "scheme": "PM-KISAN", "lang": "hi", "title": "प्रधानमंत्री किसान सम्मान निधि (दिशानिर्देश)", "url": "https://pmkisan.gov.in/Documents/प्रधानमंत्री किसान सम्मान निधि.pdf"},
+  {"id": "pmkisan-faq-en", "scheme": "PM-KISAN", "lang": "en", "title": "PM-KISAN Revised FAQs", "url": "https://pmkisan.gov.in/Documents/RevisedFAQ.pdf"},
+  {"id": "pmkisan-faq-add-en", "scheme": "PM-KISAN", "lang": "en", "title": "PM-KISAN Additional FAQs", "url": "https://pmkisan.gov.in/Documents/ADDITIONAL-FAQ-IN-RESPECTIVE-OF-THE-PM2.pdf"},
+  {"id": "pmkisan-clar-en", "scheme": "PM-KISAN", "lang": "en", "title": "PM-KISAN Clarification on Operational Guidelines", "url": "https://pmkisan.gov.in/Documents/clarification_on_OGs_of_PMKISAN.PDF"},
+  {"id": "pmkisan-refund-en", "scheme": "PM-KISAN", "lang": "en", "title": "PM-KISAN Refund Mechanism", "url": "https://pmkisan.gov.in/Documents/PM Kisan Refund Mechanism.pdf"},
+  {"id": "pmkisan-grievance-en", "scheme": "PM-KISAN", "lang": "en", "title": "PM-KISAN Grievance Mechanism by States", "url": "https://pmkisan.gov.in/Documents/SettingupofGrievanceMechanismbyStates.pdf"},
+  {"id": "pmkisan-aadhaar-en", "scheme": "PM-KISAN", "lang": "en", "title": "PM-KISAN Aadhaar Seeding of Beneficiary Database", "url": "https://pmkisan.gov.in/Documents/Aadhaar seeding of database of beneficiaries.pdf"},
+  {"id": "kcc-en", "scheme": "KCC", "lang": "en", "title": "Kisan Credit Card for PM-KISAN Beneficiaries", "url": "https://pmkisan.gov.in/Documents/finalKCCCircular.pdf"},
+  {"id": "kcc-form-en", "scheme": "KCC", "lang": "en", "title": "Kisan Credit Card Application Form", "url": "https://pmkisan.gov.in/Documents/Kcc.pdf"},
+  {"id": "pmkmy-og-en", "scheme": "PM-KMY", "lang": "en", "title": "PM Kisan Maan-Dhan Yojana Operational Guidelines", "url": "https://pmkisan.gov.in/Documents/PM-KMY - Operational Guidelines.pdf"},
+  {"id": "pmkmy-faq-en", "scheme": "PM-KMY", "lang": "en", "title": "PM Kisan Maan-Dhan Yojana FAQs", "url": "https://pmkisan.gov.in/Documents/PM-KMY - FAQs.pdf"},
+  {"id": "pmkmy-sf-en", "scheme": "PM-KMY", "lang": "en", "title": "PM Kisan Maan-Dhan Yojana Salient Features", "url": "https://pmkisan.gov.in/Documents/PM-KMY - Salient Features.pdf"},
+  {"id": "aif-og-en", "scheme": "AIF", "lang": "en", "title": "Agriculture Infrastructure Fund Operational Guidelines", "url": "https://pmkisan.gov.in/Documents/Operational Guidelines of Financing Facility under Agriculture Infrastructure Fund.pdf"},
+  {"id": "pmksy-faq-en", "scheme": "PMKSY", "lang": "en", "title": "PMKSY Per Drop More Crop FAQs", "url": "https://pmksy.gov.in/pdfLinks/FAQ.pdf"},
+  {"id": "pmksy-faq-hi", "scheme": "PMKSY", "lang": "hi", "title": "प्रधानमंत्री कृषि सिंचाई योजना – अक्सर पूछे जाने वाले प्रश्न", "url": "https://pmksy.gov.in/pdfLinks/FAQ-Hindi.pdf"},
+  {"id": "pmksy-mif-bi", "scheme": "PMKSY", "lang": "hi", "title": "Micro Irrigation Fund Brief (Hindi & English)", "url": "https://pmksy.gov.in/pdfLinks/MIF_brief hindi and Eng 02_06_2020.pdf"},
+  {"id": "pmksy-mi-guidelines-en", "scheme": "PMKSY", "lang": "en", "title": "PMKSY Micro Irrigation Operational Guidelines (2017)", "url": "https://pmksy.gov.in/MicroIrrigation/Archive/GuidelinesMIRevised250817.pdf"}
+]

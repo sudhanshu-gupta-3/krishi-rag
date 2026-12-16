@@ -1,0 +1,8 @@
+# Runtime (the deployed app). torch is installed separately as a CPU wheel in the Dockerfile.
+sentence-transformers==4.1.0
+transformers==4.51.3
+faiss-cpu==1.11.0
+rank-bm25==0.2.2
+numpy==2.1.3
+streamlit==1.45.0
+openai==1.78.0
