@@ -5,7 +5,7 @@ short answers **grounded in the official guideline PDFs, with page-level citatio
 
 > *"ड्रिप सिंचाई पर छोटे किसानों को कितनी सब्सिडी मिलती है?"* (How much drip-irrigation subsidy do small farmers get?) The answer is written in Hindi, but the fact lives in an English-only guideline, so the system has to retrieve across languages and then cite the page.
 
-**Live demo:** _coming soon (Streamlit Community Cloud)_ · **Stack:** Python · Tesseract OCR · multilingual-e5 · FAISS · BM25 · Groq (Qwen 3.8 27B, gpt-oss) · Streamlit · Docker
+**Live demo:** **[krishi-rag.streamlit.app](https://krishi-rag.streamlit.app)** (may take ~30 s to wake up) · **Stack:** Python · Tesseract OCR · multilingual-e5 · FAISS · BM25 · Groq (Qwen 3.8 27B, gpt-oss) · Streamlit · Docker
 
 **Results on a 73-question bilingual test set:** 97.1 % retrieval Hit@5 · 97.1 % answer accuracy · 100 % of answers cited · 100 % correct refusals on out-of-scope questions · Hindi→English-only retrieval 0 % → 83 %
 
