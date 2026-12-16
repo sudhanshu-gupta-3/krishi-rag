@@ -105,7 +105,7 @@ Small-sample caveat: the Hindi→English (n=6) and Hinglish (n=5) slices are sma
 ## Run it locally
 
 ```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python3.14 -m venv .venv && source .venv/bin/activate   # Python 3.11+; Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt                 # includes CPU-only torch
 cp .env.example .env            # add a free GROQ_API_KEY (console.groq.com)
 streamlit run app.py            # works without a key too (retrieval-only mode)
@@ -133,7 +133,7 @@ Dockerfile    portable container image (CPU torch, embedding model baked in)
 ## Deploy (free)
 
 **Streamlit Community Cloud:** go to share.streamlit.io → *Create app* → pick this repo, branch `main`,
-file `app.py`, Python 3.10. Under *Advanced settings → Secrets* add `GROQ_API_KEY = "gsk_..."`.
+file `app.py` (Python 3.14, the default). Under *Advanced settings → Secrets* add `GROQ_API_KEY = "gsk_..."`.
 
 Any Docker host also works: `docker build -t krishi . && docker run -p 7860:7860 -e GROQ_API_KEY=... krishi`.
 
